@@ -16,3 +16,15 @@
        alt="Energy Consumption Heatmap"
        width="800">
 </p>
+
+
+
+
+<h2>F Histogram</h2>
+
+<p align="center">
+  <img src="./F%20HIstrogram.png"
+       alt="F Histogram"
+       width="800">
+</p>
+
