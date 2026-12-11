@@ -12,6 +12,8 @@
 
 ## [Open Amazon Sales Data – Storytelling.pdf](./G%20Amazon%20Sales%20Data%20%E2%80%93%20Storytelling.pdf)
 
+## [📄 Open Amazon Sales Data Analysis Report (PDF)](./H%20Amazon%20Sales%20Data%20Analysis.pdf)
+
 <h2>Energy Consumption Heatmap</h2>
 
 <p align="center">
