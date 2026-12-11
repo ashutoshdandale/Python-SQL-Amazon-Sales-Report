@@ -1,4 +1,4 @@
-# Python--SQL--Amazon-Sales-Report
+# Python-SQL-Amazon-Sales-Report
 
 
 ## Jupyter Notebook
