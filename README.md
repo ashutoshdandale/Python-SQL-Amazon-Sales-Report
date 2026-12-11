@@ -1,13 +1,16 @@
 # Python-SQL-Amazon-Sales-Report
 
 
-## Jupyter Notebook
 
-[Open Notebook.ipynb](./A%20%20%20Notebook.ipynb)
+## [Open Notebook.ipynb](./A%20%20%20Notebook.ipynb)
 
-[Open Data Cleaning.ipynb](./B%20%20%20Data%20Cleaning.ipynb)
+## [Open Data Cleaning.ipynb](./B%20%20%20Data%20Cleaning.ipynb)
 
+## [Open Exploratory Data Analysis.ipynb](./C%20Exploratory%20Data%20Analysis.ipynb)
 
+## [Open Hypothesis.ipynb](./D%20Hypothesis.ipynb)
+
+## [Open Amazon Sales Data – Storytelling.pdf](./G%20Amazon%20Sales%20Data%20%E2%80%93%20Storytelling.pdf)
 
 <h2>Energy Consumption Heatmap</h2>
 
