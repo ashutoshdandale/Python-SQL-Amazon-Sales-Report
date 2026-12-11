@@ -34,6 +34,29 @@
        width="800">
 </p>
 
+amazon-sales-analysis/
+├── A Notebook.ipynb                      
+├── B Data Cleaning.ipynb                 
+├── C Exploratory Data Analysis.ipynb      
+├── D Hypothesis.ipynb                    
+├── Dataset.xlsx                          
+├── E Heatmap.png                          
+├── F HIstrogram.png                      
+├── G Amazon Sales Data – Storytelling.pdf
+├── H Amazon Sales Data Analysis.pdf      
+├── I Screen Recording.mp4                
+└── README.md                              
+
+
+
+
+
+
+
+
+
+
+
 
 # Project Workflow
 
@@ -42,5 +65,10 @@
 ## SQL: Analyze product pricing, order quantities, cancelled orders, and business problems.
 
 ## Visualization: Create charts and correlation heatmaps.
+
+
+
+# Auther
+## Data Analysis|Amazon Sales Report 
 
 ## Reporting: Present key findings and business insights.
