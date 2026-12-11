@@ -4,6 +4,7 @@
 
 ## [Open Notebook.ipynb](./A%20%20%20Notebook.ipynb)
 
+[Download Amazon Sales Dataset](./Dataset.xlsx)
 ## [Open Data Cleaning.ipynb](./B%20%20%20Data%20Cleaning.ipynb)
 
 ## [Open Exploratory Data Analysis.ipynb](./C%20Exploratory%20Data%20Analysis.ipynb)
