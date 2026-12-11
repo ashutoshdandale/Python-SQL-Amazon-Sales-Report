@@ -33,3 +33,13 @@
        width="800">
 </p>
 
+
+# Project Workflow
+
+## Python: Data cleaning, preprocessing, outlier removal, and exploratory data analysis.
+
+## SQL: Analyze product pricing, order quantities, cancelled orders, and business problems.
+
+## Visualization: Create charts and correlation heatmaps.
+
+## Reporting: Present key findings and business insights.
