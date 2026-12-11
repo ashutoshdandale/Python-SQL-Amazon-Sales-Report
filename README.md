@@ -34,7 +34,7 @@
        width="800">
 </p>
 
-
+## [▶ Watch Amazon Sales Analysis Screen Recording](./I%20%20%20%20Screen%20Recording.mp4)
 # Project Workflow
 
 ## Python: Data cleaning, preprocessing, outlier removal, and exploratory data analysis.
