@@ -14,7 +14,7 @@
 ## [Open Amazon Sales Data – Storytelling.pdf](./G%20Amazon%20Sales%20Data%20%E2%80%93%20Storytelling.pdf)
 
 ## [📄 Open Amazon Sales Data Analysis Report (PDF)](./H%20Amazon%20Sales%20Data%20Analysis.pdf)
-
+## [▶ Watch Amazon Sales Analysis Screen Recording](./I%20%20%20%20Screen%20Recording.mp4)
 <h2>Energy Consumption Heatmap</h2>
 
 <p align="center">
@@ -34,7 +34,7 @@
        width="800">
 </p>
 
-## [▶ Watch Amazon Sales Analysis Screen Recording](./I%20%20%20%20Screen%20Recording.mp4)
+
 # Project Workflow
 
 ## Python: Data cleaning, preprocessing, outlier removal, and exploratory data analysis.
