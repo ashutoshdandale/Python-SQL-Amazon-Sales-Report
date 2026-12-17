@@ -17,6 +17,20 @@
 ## [▶ Watch Amazon Sales Analysis Screen Recording](./I%20%20%20%20Screen%20Recording.mp4)
 <h2>Energy Consumption Heatmap</h2>
 
+
+amazon-sales-analysis/
+├── A Notebook.ipynb                      
+├── B Data Cleaning.ipynb                 
+├── C Exploratory Data Analysis.ipynb      
+├── D Hypothesis.ipynb                    
+├── Dataset.xlsx                          
+├── E Heatmap.png                          
+├── F HIstrogram.png                      
+├── G Amazon Sales Data – Storytelling.pdf
+├── H Amazon Sales Data Analysis.pdf      
+├── I Screen Recording.mp4                
+└── README.md  
+
 <p align="center">
   <img src="./E%20Heatmap.png"
        alt="Energy Consumption Heatmap"
@@ -33,28 +47,6 @@
        alt="F Histogram"
        width="800">
 </p>
-
-amazon-sales-analysis/
-├── A Notebook.ipynb                      
-├── B Data Cleaning.ipynb                 
-├── C Exploratory Data Analysis.ipynb      
-├── D Hypothesis.ipynb                    
-├── Dataset.xlsx                          
-├── E Heatmap.png                          
-├── F HIstrogram.png                      
-├── G Amazon Sales Data – Storytelling.pdf
-├── H Amazon Sales Data Analysis.pdf      
-├── I Screen Recording.mp4                
-└── README.md                              
-
-
-
-
-
-
-
-
-
 
 
 
