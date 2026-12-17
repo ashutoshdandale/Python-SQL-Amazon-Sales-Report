@@ -29,7 +29,10 @@ amazon-sales-analysis/
 ├── G Amazon Sales Data – Storytelling.pdf
 ├── H Amazon Sales Data Analysis.pdf      
 ├── I Screen Recording.mp4                
-└── README.md  
+└── README.md
+
+
+
 <h2>Energy Consumption Heatmap</h2>
 <p align="center">
   <img src="./E%20Heatmap.png"
