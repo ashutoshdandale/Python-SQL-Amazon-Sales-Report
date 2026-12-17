@@ -15,7 +15,7 @@
 
 ## [📄 Open Amazon Sales Data Analysis Report (PDF)](./H%20Amazon%20Sales%20Data%20Analysis.pdf)
 ## [▶ Watch Amazon Sales Analysis Screen Recording](./I%20%20%20%20Screen%20Recording.mp4)
-<h2>Energy Consumption Heatmap</h2>
+
 
 
 amazon-sales-analysis/
@@ -30,7 +30,7 @@ amazon-sales-analysis/
 ├── H Amazon Sales Data Analysis.pdf      
 ├── I Screen Recording.mp4                
 └── README.md  
-
+<h2>Energy Consumption Heatmap</h2>
 <p align="center">
   <img src="./E%20Heatmap.png"
        alt="Energy Consumption Heatmap"
