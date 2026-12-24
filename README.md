@@ -66,4 +66,4 @@ amazon-sales-analysis/
 # Auther
 ## Data Analysis|Amazon Sales Report 
 
-## Reporting: Present key findings and business insights.
+## Reporting: Presented key findings, analyzed sales trends, and communicated actionable business insights through clear reports and visualizations.
