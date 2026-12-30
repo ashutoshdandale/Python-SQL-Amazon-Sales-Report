@@ -19,7 +19,7 @@
 
 
 amazon-sales-analysis/
-├── A Notebook.ipynb                      
+## ├── A Notebook.ipynb                      
 ├── B Data Cleaning.ipynb                 
 ├── C Exploratory Data Analysis.ipynb      
 ├── D Hypothesis.ipynb                    
